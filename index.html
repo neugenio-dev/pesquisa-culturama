@@ -12,10 +12,10 @@
     </header>
     <section>
         <form action="" method="get">
-
-            <fieldset>
-                 <!--DADOS PESSOAIS -->
-                <legend>Dados Pessoais</legend>
+   <!--   
+          <fieldset>
+                
+            <legend>Dados Pessoais</legend>
                 <label for="userName">Nome</label>
                 <input type="text" name="userName" required>
                 <br>
@@ -36,11 +36,29 @@
                 <br>
                 
 
-                <button type="submit">Enviar</button>
+              
+          </fieldset>  -->
+           <fieldset>
+                <legend>Perfil</legend>
 
+                <P>Gênero:</P>
+                <input type="radio" name="userGender" value="Feminino">
+                <label for="userGender">Feminino</label>
 
-            </fieldset>
-            
+                <input type="radio" name="userGender" value="Masculino">
+                <label for="userGender">Masculino</label> 
+
+                <input type="radio" name="userGender" value="notInformed">
+                <label for="userGender">Prefiro não informar</label>
+
+                
+
+           </fieldset>
+          
+          
+          
+          <button type="submit">Enviar</button>
+         
         </form>
     </section>
     
