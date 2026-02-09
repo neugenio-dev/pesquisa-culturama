@@ -69,6 +69,17 @@ input, select, textarea{
  min-height: 100px;
  }
 
+ 
+ input[type="file"],
+ input[type="tel"]{
+    margin-bottom:0;
+ }
+
+ small{
+    margin-bottom: 20px;
+    display: inline-block;
+ }
+
  input[type="radio"],
  input[type="checkbox"]{
     width: auto;
@@ -113,3 +124,102 @@ input, select, textarea{
     background-color: rgb(177, 0, 0);
     color: #ffffff;
  }
+
+
+ /* --------CSS da página Sucesso------------------*/
+ 
+ 
+.bodysuc{
+    background-color: #ffffff;
+}
+
+
+
+.headersuc{
+    width: auto;
+    max-width: 580px;
+    max-height: 100px;
+    margin: 180px auto 0px;
+    background-color: rgb(196, 198, 198);
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    text-align: center;
+    padding-bottom: 30px;
+     overflow: hidden;
+    
+}
+
+.mainsuc{
+    width: auto;
+    max-width: 580px;
+    min-height: 250px;
+    margin: 0 auto;
+    text-align: center;
+    background-color:  rgb(59, 67, 67);
+    padding: auto;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+.h1suc{
+    color: #ffffff;
+    padding-top: 35px;
+    animation: aparecer 1s ;
+    font-family: "Fjala One";
+    
+    
+}
+
+.psuc{
+    color: #ffffff;
+    padding-top: 20px;
+    font-family: "Work Sans, sans-serif";
+}
+
+
+#logo{
+    width: 100px;
+    float: left;
+    margin-left: 20px;
+    margin-top: 12px;
+    cursor: pointer;
+    
+}
+
+#conf{
+    animation: flutuar 3s linear infinite;
+}
+
+#close{
+    width: 50px;
+    float: right;
+    margin-top: 12px;
+    margin-right: 20px;
+    cursor: pointer;
+
+}
+
+@keyframes flutuar{
+    0%, 100%{
+        transform: translateY(0px);
+        width: 80px;
+
+    }50%{
+        transform: translateX(-20px);
+        width: 100px;
+    }
+}
+@keyframes aparecer{
+    from{
+        font-size: 100px;
+        color: rgb(59, 67, 67);
+        padding: 0px;
+        margin: 0px;
+        object-position: 500px;
+    }
+    
+    to{
+       font-size: 32px;
+       color: rgb(255, 255, 255)};
+    
+}
