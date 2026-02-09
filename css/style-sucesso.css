@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #ffffff;
+}
+
+
+
+header{
+    width: auto;
+    max-width: 580px;
+    max-height: 100px;
+    margin: 180px auto 0px;
+    background-color: rgb(196, 198, 198);
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    text-align: center;
+    padding-bottom: 30px;
+     overflow: hidden;
+    
+}
+
+main{
+    width: auto;
+    max-width: 580px;
+    min-height: 250px;
+    margin: 0 auto;
+    text-align: center;
+    background-color:  rgb(59, 67, 67);
+    padding: auto;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+h1{
+    color: #ffffff;
+    padding-top: 35px;
+    
+    
+}
+
+p{
+    color: #ffffff;
+    padding-top: 20px;
+}
+
+
+#logo{
+    width: 100px;
+    float: left;
+    margin-left: 20px;
+    margin-top: 12px;
+    cursor: pointer;
+    
+}
+
+#conf{
+    animation: flutuar 3s linear infinite;
+}
+
+#close{
+    width: 50px;
+    float: right;
+    margin-top: 12px;
+    margin-right: 20px;
+    cursor: pointer;
+
+}
+
+@keyframes flutuar{
+    0%, 100%{
+        transform: translateY(0px);
+        width: 80px;
+
+    }50%{
+        transform: translateX(-20px);
+        width: 100px;
+    }
+}
